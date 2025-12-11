@@ -1,0 +1,12 @@
+# Java
+server/target/
+*.log
+
+# IntelliJ / VS Code
+.idea/
+.vscode/
+*.iml
+
+# Node
+web/node_modules/
+web/dist/

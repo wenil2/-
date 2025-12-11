@@ -1,0 +1,19 @@
+{
+  "properties": [
+    {
+      "name": "app.jwt.issuer",
+      "type": "java.lang.String",
+      "description": "JWT issuer claim value."
+    },
+    {
+      "name": "app.jwt.secret",
+      "type": "java.lang.String",
+      "description": "Shared secret used to sign tokens."
+    },
+    {
+      "name": "app.jwt.access-token-minutes",
+      "type": "java.lang.Long",
+      "description": "Token lifetime in minutes."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+spring:
+  datasource:
+    url: ${DB_URL:jdbc:mysql://${DB_HOST:yidong-db.local}:${DB_PORT:3306}/yidong_manager?useUnicode=true&characterEncoding=UTF-8&serverTimezone=Asia/Shanghai&useSSL=false&allowPublicKeyRetrieval=true}
+    username: ${DB_USERNAME:appuser}
+    password: ${DB_PASSWORD:123456}
+    driver-class-name: ${DB_DRIVER:com.mysql.cj.jdbc.Driver}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    properties:
+      "[hibernate.format_sql]": true
+      "[hibernate.dialect]": ${HIBERNATE_DIALECT:org.hibernate.dialect.MySQLDialect}
+    open-in-view: false
+
+server:
+  port: 9090
+  address: 0.0.0.0
+
+app:
+  jwt:
+    issuer: yidong-manager
+    secret: ${JWT_SECRET:change-me}
+    access-token-minutes: 120
+  media:
+    root: ${MEDIA_ROOT:uploads}
+    public-prefix: /uploads
